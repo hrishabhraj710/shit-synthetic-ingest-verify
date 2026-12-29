@@ -1,0 +1,7 @@
+{
+  "name": "shit-synthetic-ledger-verify",
+  "private": true,
+  "scripts": { "build": "tsc", "test": "vitest run", "lint": "eslint" },
+  "dependencies": { "express": "^4.19.0", "zod": "^3.23.0", "@prisma/client": "^5.15.0", "react": "^18.3.0", "firebase": "^10.12.0" },
+  "devDependencies": { "typescript": "^5.4.0", "vitest": "^1.6.0" }
+}
